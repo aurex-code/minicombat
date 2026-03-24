@@ -1,0 +1,12 @@
+{
+  "name": "mini-combat",
+  "version": "1.0.0",
+  "description": "Mini Combat 2D Multiplayer Game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.0"
+  }
+}
